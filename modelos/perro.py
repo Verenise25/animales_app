@@ -1,0 +1,8 @@
+from modelos.animal import Animal
+
+class Perro(Animal):
+    def __init__(self, nombre):
+        super().__init__(nombre)
+
+    def hacer_sonido(self):
+        return "Guau"
